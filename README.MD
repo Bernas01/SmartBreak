@@ -77,7 +77,7 @@ ESP32 aciona LED/buzzer e exibe no Serial Monitor.
 
 🚀 Instalação e Execução
 1. Clone o repositório
-git clone https://github.com/SEU_REPO/smartbreak.git
+git clone https://github.com/Bernas01/SmartBreak.git
 
 2. Instale dependências do ESP32
 
